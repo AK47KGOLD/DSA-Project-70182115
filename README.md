@@ -135,7 +135,7 @@ Demonstration code and test cases: To be added.
 |---|---|---|
 | 1 | Muhammad Abbas Khokhar | 70182115 |
 | 2 | Musaif Khan | 70180606 |
-| 3 | Usman Rahat | 70182115 |
+| 3 | Usman Rahat | 70182151 |
 
 ## Repository
 
