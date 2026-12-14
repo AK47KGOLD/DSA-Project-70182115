@@ -79,17 +79,31 @@ DSA-Project/
 
 ## Configuration
 
-Before running the application, configure the MySQL connection in the C++ source code.
+The application uses an environment variable to securely retrieve the MySQL password.
 
-Use your own MySQL credentials:
+Before running the application, configure the following database details:
 
 - Host: `127.0.0.1`
 - Port: `3306`
-- Username: Your MySQL username
-- Password: Your MySQL password
+- Username: `root` (or your MySQL username)
+- Password: Stored in the `MYSQL_PASSWORD` environment variable
 - Database: `online_voting_system`
 
-Do not publish actual database passwords or private credentials.
+**PowerShell:**
+
+```powershell
+$env:MYSQL_PASSWORD = Read-Host "Enter MySQL password"
+```
+
+**Command Prompt (CMD):**
+
+```cmd
+set "MYSQL_PASSWORD=YOUR_MYSQL_PASSWORD"
+```
+
+Run the application from the same terminal session in which the environment variable was configured.
+
+Never hardcode or publish actual database passwords or private credentials.
 
 ## Compilation and Execution
 
@@ -104,7 +118,7 @@ g++ main.cpp Manager/VotingManager.cpp Models/AuditLinkedList.cpp Validation/Val
 Run the application:
 
 ```bash
-./main.exe
+.\main.exe
 ```
 
 Make sure the MySQL Server is running and the required MySQL client DLL files are available beside the executable.
