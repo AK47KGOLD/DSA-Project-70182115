@@ -25,7 +25,8 @@ It uses different data structures to improve data management, searching, eligibi
 | Hash Sets | `unordered_set` | Tracks administrators, parties, candidates, elections, eligibility, and voting records. |
 | Queue | `queue` | Manages the polling queue using FIFO. |
 | Stack | `stack` | Stores administrator undo actions using LIFO. |
-| Singly Linked List | Custom linked list | Maintains in-memory audit log records. |
+| Singly Linked List | Custom `AuditLinkedList` | Maintains in-memory audit log records. |
+| Max-Heap | `std::priority_queue<CandidateScore>` | Ranks candidates by total votes and displays the election leaderboard. |
 
 ## Main Features
 
