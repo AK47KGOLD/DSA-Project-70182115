@@ -119,9 +119,9 @@ Demonstration code and test cases: To be added.
 
 | No. | Member Name | Roll Number |
 |---|---|---|
-| 1 | [Member Name] | [Roll Number] |
-| 2 | [Member Name] | [Roll Number] |
-| 3 | [Member Name] | [Roll Number] |
+| 1 | Muhammad Abbas Khokhar | 70182115 |
+| 2 | Musaif Khan | 70180606 |
+| 3 | Usman Rahat | 70182115 |
 
 ## Repository
 
