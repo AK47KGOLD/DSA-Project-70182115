@@ -1,43 +1,74 @@
-Secure Online Voting & Election Management System
-Project Overview
-The Secure Online Voting & Election Management System is a C++ and MySQL-based application designed to manage election activities, voter records, political parties, candidates, and voting operations.
+
+# Secure Online Voting & Election Management System
+
+## Project Overview
+
+The **Secure Online Voting & Election Management System** is a C++ and MySQL-based application designed to manage election activities, voter records, political parties, candidates, and voting operations.
 
 The system provides administrative operations for managing elections, registering candidates and parties, enrolling eligible voters, processing votes, and displaying election information.
 
 It uses different data structures to improve data management, searching, eligibility checking, polling queue management, and audit log handling.
 
-Technologies Used
-Programming Language: C++
-Database Management System: MySQL 8.0
-Database Connectivity: MySQL C API
-Compiler: GCC (MSYS2 UCRT64)
-IDE: Visual Studio Code
-Data Structures Used
-Data Structure	Implementation	Purpose
-Hash Table	unordered_map	Stores voter records using Voter ID as the key.
-Hash Sets	unordered_set	Tracks administrators, parties, candidates, elections, eligibility, and voting records.
-Queue	queue	Manages the polling queue using FIFO.
-Stack	stack	Stores administrator undo actions using LIFO.
-Singly Linked List	Custom linked list	Maintains in-memory audit log records.
-Main Features
-Administrator management.
-Voter registration and validation.
-Political party management.
-Candidate registration and management.
-Election creation and management.
-Voter eligibility and election enrollment.
-Polling queue management.
-Vote casting and duplicate-voting checks.
-Election information and voting records.
-Audit log management.
-Election results and vote counting.
-Project Structure
-DSA-Project/
+## Technologies Used
+
+- C++
+- MySQL 8.0
+- MySQL C API
+- GCC Compiler (MSYS2 UCRT64)
+- Visual Studio Code
+
+## Data Structures Used
+
+- **Unordered Map:** Used for efficient data storage and searching.
+- **Unordered Set:** Used for maintaining unique records.
+- **Queue (FIFO):** Used for managing voters waiting to cast their votes.
+- **Stack (LIFO):** Used for tracking election status changes and undo operations.
+- **Singly Linked List:** Used for maintaining audit logs.
+- **Max-Heap:** Used for displaying the live election leaderboard.
+
+## Main Features
+
+### Voter Management
+- Register new voters.
+- Validate voter age (18+).
+- Update voter details.
+- Delete voter records.
+
+### Political Party Management
+- Add political parties.
+- Display all registered parties.
+
+### Candidate Management
+- Register candidates with qualification details.
+- Assign candidates to political parties.
+- Update candidate information.
+- Delete candidate records.
+
+### Election Management
+- Create new elections.
+- Enroll eligible voters.
+- Assign candidates to elections.
+- Update election status.
+- Undo the last election status change.
+
+### Voting System
+- Manage voters through a FIFO queue.
+- Cast votes in an election.
+- Prevent duplicate voting.
+- Display cast ballots.
+
+### Data Structure Operations
+- Display live election results using a Max-Heap.
+- Manage election status changes using a Stack.
+- Maintain audit logs using a Singly Linked List.
+
+## Project Structure
+
+```text
+DSA-Project-70182115/
 │
-├── main.cpp
-├── libmysql.dll
-├── libcrypto-3-x64.dll
-├── libssl-3-x64.dll
+├── database/
+│   └── voting_system.sql
 │
 ├── Manager/
 │   ├── VotingManager.cpp
@@ -51,57 +82,42 @@ DSA-Project/
 │   ├── Validators.cpp
 │   └── Validators.h
 │
-├── database/
-│   └── voting_system.sql
+├── main.cpp
+├── README.md
 │
-└── README.md
-Database Setup
-Install MySQL Server 8.0.
-Open MySQL Workbench.
-Connect to your MySQL Server.
-Open database/voting_system.sql.
-Execute the SQL script to create the database and its tables.
-Ensure the database name is online_voting_system.
-Configuration
-The application uses an environment variable to securely retrieve the MySQL password.
+├── libmysql.dll
+├── libcrypto-3-x64.dll
+└── libssl-3-x64.dll
+```
 
-Before running the application, configure the following database details:
+## Database Setup
 
-Host: 127.0.0.1
-Port: 3306
-Username: root (or your MySQL username)
-Password: Stored in the MYSQL_PASSWORD environment variable
-Database: online_voting_system
-PowerShell:
+1. Install MySQL Server.
+2. Open MySQL Workbench or your preferred MySQL client.
+3. Create the project database by importing the SQL file:
 
-$env:MYSQL_PASSWORD = Read-Host "Enter MySQL password"
-Command Prompt (CMD):
+   `database/voting_system.sql`
 
-set "MYSQL_PASSWORD=YOUR_MYSQL_PASSWORD"
-Run the application from the same terminal session in which the environment variable was configured.
+4. Configure the database connection details in the project source code if required.
 
-Never hardcode or publish actual database passwords or private credentials.
+## Compilation and Execution
 
-Compilation and Execution
-The project can be compiled using GCC through MSYS2 UCRT64.
+The project requires a configured C++ compiler and MySQL development libraries.
 
-Run the following command from the project root directory:
+Compile and run the project using the appropriate compiler and MySQL library configuration for your system.
 
-g++ main.cpp Manager/VotingManager.cpp Models/AuditLinkedList.cpp Validation/Validators.cpp -IC:/msys64/ucrt64/include/mariadb -LC:/msys64/ucrt64/lib -lmariadb -o main.exe
-Run the application:
+## Group Members
 
-.\main.exe
-Make sure the MySQL Server is running and the required MySQL client DLL files are available beside the executable.
+| No. | Name | Roll Number |
+|---|---|---|
+| 1 | Muhammad Abbas Khokhar | 70182115 |
+| 2 | Usman Rahat | 70182151 |
+| 3 | Musaif Khan | 70180606 |
 
-Demo
-Demo video: To be added.
+## Demo
 
-Demonstration code and test cases: To be added.
+A demonstration video and sample test inputs will be added to this repository.
 
-Group Members
-No.	Member Name	Roll Number
-1	Muhammad Abbas Khokhar	70182115
-2	Musaif Khan	70180606
-3	Usman Rahat	70182151
-Repository
-GitHub Repository: To be added.
+## GitHub Repository
+
+[DSA-Project-70182115](https://github.com/AK47KGOLD/DSA-Project-70182115)
