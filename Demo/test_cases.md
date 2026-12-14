@@ -13,15 +13,10 @@ The demonstration uses the following records from the supplied SQL database:
 
 
 | Entity | ID |
-
 |---|---|
-
 | Admin | 2 |
-
 | Election | 302 |
-
 | Candidate | 201 |
-
 | Candidate | 203 |
 
 
