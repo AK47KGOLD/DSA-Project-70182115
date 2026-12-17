@@ -162,8 +162,7 @@ g++ main.cpp Manager/VotingManager.cpp Models/AuditLinkedList.cpp Validation/Val
 
 ## Demo
 
-- **Demonstration Video:** To be added.
-- **Demonstration Code and Test Cases:** To be added.
+- **Demonstration Video:** Demo/demo.mp4
 
 ## Group Members
 
